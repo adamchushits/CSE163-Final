@@ -16,6 +16,7 @@ Following Python libraries are used and should be installed:
 - lightkurve
 - astropy
 - scikit-learn
+- astropy.units
 
 ## Datasets
 
@@ -36,9 +37,9 @@ These files and datasets are placed in the datasets file
    and determines and compare orbital periods. It is import by the main.py.
 - `ml.py` - Trains and evaluates neural network regression models, and find the relationship
   between the accuracy of model and orbital distances of planets. It is import by the main.py.
-- 'planet_analysis.py' - Analyze the transit-to-orbital ratio of planet and find the shortest
+- `planet_analysis.py` - Analyze the transit-to-orbital ratio of planet and find the shortest
   range of ratio for each type containing half of the planets. It is import by the main.py.
-- 'plot_planets_graphs.py' - plot all the graphs in this project. It isimport by the main.py.
+- `plot_planets_graphs.py` - plot all the graphs in this project. It isimport by the main.py.
 - `test.py` - Contains tests for the methods.
 
 # Running the Project
