@@ -26,7 +26,7 @@ This project requires three datasets:
 - TESS TOI Target Information.
 - NASA Exoplanet Archive Planetary Systems dataset.
 
-These files and datasets exoplanet_data.zip
+These files and datasets are located in exoplanet_data.zip
 
 ## File Descriptions
 
