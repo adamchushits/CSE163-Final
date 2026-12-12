@@ -49,5 +49,5 @@ These files and datasets are placed in the datasets file
 3. Install the required libraries.
 4. Move all datasets in the same folder with Python files.
 5. Change the file name or the filename called in my 'main.py' to ensure it could find the file.
-6. Run the 'main.py' file
+6. Run the `main.py` file
 7. Test the code by running the 'test.py' file
