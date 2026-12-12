@@ -26,7 +26,7 @@ This project requires three datasets:
 - TESS TOI Target Information.
 - NASA Exoplanet Archive Planetary Systems dataset.
 
-These files and datasets are placed in the datasets file
+These files and datasets exoplanet_data.zip
 
 ## File Descriptions
 
@@ -45,9 +45,10 @@ These files and datasets are placed in the datasets file
 # Running the Project
 
 1. Download or clone the repository.
-2. Open a terminal
-3. Install the required libraries.
-4. Move all datasets in the same folder with Python files.
-5. Change the file name or the filename called in my 'main.py' to ensure it could find the file.
-6. Run the `main.py` file
-7. Test the code by running the `test.py` file
+2. Download and extract the Exoplanet_data.zip
+3. Open a terminal
+4. Install the required libraries.
+5. Move all datasets in the same folder with Python files.
+6. Change the file name or the filename called in my 'main.py' to ensure it could find the file.
+7. Run the `main.py` file
+8. Test the code by running the `test.py` file
