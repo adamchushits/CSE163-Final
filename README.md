@@ -7,6 +7,7 @@ learning to predict the orbital distance of planets.
 ## Environment and Libraries
 
 These coding files was developed using Python 3.14.9 in Visual Studio Code.
+Required packages are listed in rquirements.txt
 
 Following Python libraries are used and should be installed:
 - pandas
